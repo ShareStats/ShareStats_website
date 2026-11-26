@@ -37,7 +37,7 @@ Educators are invited to share their experiences, showcase innovative projects, 
 | 14:00–14:30 | 🗣️ | **Mark-Patrick Roeling** – Teaching statistics in war studies; LLM-based course material and training |
 | 14:30–15:00 | ☕ | Coffee and tea break |
 | 15:00–15:30 | 🗣️ | **Sharon Klinkenberg** – Statistical Reasoning Bot with UvAChat |
-| 15:30–16:00 | 🗣️ | **João Gonçalves** – Open-source AI tools for SSH |
+| 15:30–16:00 | 🗣️ | **João Gonçalves** – Open-source AI tools for Open-source AI tools for Social Sciences and Humanities |
 | 16:00–16:30 | 💬 | Plenary discussion |
 | 16:30–17:00 | 🥂 | Closing and drinks |
 
