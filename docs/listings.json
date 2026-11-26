@@ -1,5 +1,11 @@
 [
   {
+    "listing": "/news/index.html",
+    "items": [
+      "/news/symposium-oer-meets-ai.html"
+    ]
+  },
+  {
     "listing": "/instructions/index.html",
     "items": [
       "/instructions/ans.html",
@@ -10,12 +16,6 @@
       "/instructions/moodle.html",
       "/instructions/testvision.html",
       "/instructions/wooclap.html"
-    ]
-  },
-  {
-    "listing": "/news/index.html",
-    "items": [
-      "/news/sharestats-started.html"
     ]
   },
   {

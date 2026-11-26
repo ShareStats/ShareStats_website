@@ -5,6 +5,7 @@ date: "2020-10-07T12:52:36+06:00"
 description: Nieuwsbrief 1
 image: blog-post-3.jpg
 title: ShareStats started!
+draft: true
 ---
 
 The ShareStats project started on September 1, 2020. The project runs for 2 years and is funded by SURF and the  participating universities.

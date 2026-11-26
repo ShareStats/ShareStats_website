@@ -17,6 +17,8 @@ website:
     logo-alt: "ShareStats"
     collapse-below: lg
     right:
+      - text: "News"
+        href: news/index.qmd
       - text: "About ShareStats"
         menu: 
         - text: "Meet the team"
@@ -44,6 +46,7 @@ website:
             href: development/qualityProcedure.qmd
       - text: "Instructions"
         href: instructions/index.qmd
+
       
   page-navigation: true
 #  back-to-top-navigation: true        

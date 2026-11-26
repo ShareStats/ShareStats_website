@@ -1,0 +1,67 @@
+---
+title: "Symposium: OER meets AI in Statistics Education"
+page-layout: article
+date: "2026-01-28"
+description: "Symposium at Erasmus University Rotterdam"
+# image: blog-post-3.jpg
+---
+
+::: {.callout-note appearance="minimal"}
+**📅 Thursday, January 28 · 13:00–17:00**  
+Mandeville Building, Erasmus University Rotterdam
+:::
+
+## About the Symposium
+
+The [ShareStats](https://sharestats.nl) project has developed an open educational resource (OER) comprising over 5,000 statistics questions designed for formative and summative assessment in higher education. This symposium explores the intersection of OER and artificial intelligence (AI) and how they can be combined to enhance statistics education.
+
+Beyond ShareStats, numerous open education initiatives — open textbooks, open-source software, and R Shiny applications — are transforming how statistics is taught and learned. AI presents unprecedented opportunities to automate content generation, personalise learning experiences, and provide real-time feedback.
+
+**Key questions we will address:**
+
+- How can we develop effective AI tools and make them open source?
+- Which educational sources should be used, and should they always be OER?
+- How can AI tools be customised for specific courses?
+
+Educators are invited to share their experiences, showcase innovative projects, and discuss the future of AI tools and OER in statistics education.
+
+---
+
+## Programme
+
+| Time | | |
+|------|---|---|
+| 13:00–13:15 | ☕ | Walk-in with coffee and tea |
+| 13:15–13:30 | 🎤 | Welcome and introduction |
+| 13:30–14:00 | 🗣️ | **Lothar Kuiper** – Why AI in statistics education needs open educational resources: lessons from designing an AI learning environment built on course material |
+| 14:00–14:30 | 🗣️ | **Mark-Patrick Roeling** – Teaching statistics in war studies; LLM-based course material and training |
+| 14:30–15:00 | ☕ | Coffee and tea break |
+| 15:00–15:30 | 🗣️ | **Sharon Klinkenberg** – Statistical Reasoning Bot with UvAChat |
+| 15:30–16:00 | 🗣️ | **João Gonçalves** – Open-source AI tools for SSH |
+| 16:00–16:30 | 💬 | Plenary discussion |
+| 16:30–17:00 | 🥂 | Closing and drinks |
+
+: {tbl-colwidths="[15, 5, 80]"}
+
+---
+
+## Practical Information
+
+**Date:** Thursday, January 28  
+**Time:** 13:00–17:00  
+**Location:** Mandeville Building, room T.B.A.  
+**Organisation:** Erasmus University Rotterdam
+
+---
+
+## Register
+
+Registration is free but required. Please register in advance using the link below.
+
+::: {style="text-align: center; margin: 2em 0;"}
+[**Register here →**](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=1gJZcT72jUuSm0uxcLrUktfVNZOn3QRBjKX0_UP2vmhUQ0gwVVdPNlhOTTdSUFgxTTcxMEhWM0VNTi4u){.btn .btn-primary style="font-size: 1.1em; padding: 0.6em 1.8em;"}
+:::
+
+---
+
+*Join us for an afternoon of inspiring presentations, knowledge exchange, and discussion as we explore and shape the future of statistics education!*

@@ -1,5 +1,5 @@
 ---
-title: "ShareStats Newsletters"
+title: "ShareStats News"
 listing: default
 ---
 
