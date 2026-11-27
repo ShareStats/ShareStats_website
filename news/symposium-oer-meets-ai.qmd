@@ -1,9 +1,11 @@
 ---
-title: "Symposium: OER meets AI in Statistics Education"
+title: "OER meets AI in Statistics Education"
 page-layout: article
-date: "2026-01-28"
+date: now
 description: "Symposium at Erasmus University Rotterdam"
-# image: blog-post-3.jpg
+title-block-banner: ../images/hero-area-sharestats.webp
+# title-block-banner-color: "#f5f5f5"
+image: ../images/hero-area-sharestats.webp
 ---
 
 ::: {.callout-note appearance="minimal"}

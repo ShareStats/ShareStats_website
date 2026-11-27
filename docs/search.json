@@ -44,35 +44,35 @@
   {
     "objectID": "news/symposium-oer-meets-ai.html",
     "href": "news/symposium-oer-meets-ai.html",
-    "title": "Symposium: OER meets AI in Statistics Education",
+    "title": "OER meets AI in Statistics Education",
     "section": "",
     "text": "📅 Thursday, January 28 · 13:00–17:00\nMandeville Building, Erasmus University Rotterdam"
   },
   {
     "objectID": "news/symposium-oer-meets-ai.html#about-the-symposium",
     "href": "news/symposium-oer-meets-ai.html#about-the-symposium",
-    "title": "Symposium: OER meets AI in Statistics Education",
+    "title": "OER meets AI in Statistics Education",
     "section": "About the Symposium",
     "text": "About the Symposium\nThe ShareStats project has developed an open educational resource (OER) comprising over 5,000 statistics questions designed for formative and summative assessment in higher education. This symposium explores the intersection of OER and artificial intelligence (AI) and how they can be combined to enhance statistics education.\nBeyond ShareStats, numerous open education initiatives — open textbooks, open-source software, and R Shiny applications — are transforming how statistics is taught and learned. AI presents unprecedented opportunities to automate content generation, personalise learning experiences, and provide real-time feedback.\nKey questions we will address:\n\nHow can we develop effective AI tools and make them open source?\nWhich educational sources should be used, and should they always be OER?\nHow can AI tools be customised for specific courses?\n\nEducators are invited to share their experiences, showcase innovative projects, and discuss the future of AI tools and OER in statistics education."
   },
   {
     "objectID": "news/symposium-oer-meets-ai.html#programme",
     "href": "news/symposium-oer-meets-ai.html#programme",
-    "title": "Symposium: OER meets AI in Statistics Education",
+    "title": "OER meets AI in Statistics Education",
     "section": "Programme",
     "text": "Programme\n\n\n\n\n\n\n\n\nTime\n\n\n\n\n\n\n13:00–13:15\n☕\nWalk-in with coffee and tea\n\n\n13:15–13:30\n🎤\nWelcome and introduction\n\n\n13:30–14:00\n🗣️\nLothar Kuiper – Why AI in statistics education needs open educational resources: lessons from designing an AI learning environment built on course material\n\n\n14:00–14:30\n🗣️\nMark-Patrick Roeling – Teaching statistics in war studies; LLM-based course material and training\n\n\n14:30–15:00\n☕\nCoffee and tea break\n\n\n15:00–15:30\n🗣️\nSharon Klinkenberg – Statistical Reasoning Bot with UvAChat\n\n\n15:30–16:00\n🗣️\nJoão Gonçalves – Open-source AI tools for Open-source AI tools for Social Sciences and Humanities\n\n\n16:00–16:30\n💬\nPlenary discussion\n\n\n16:30–17:00\n🥂\nClosing and drinks"
   },
   {
     "objectID": "news/symposium-oer-meets-ai.html#practical-information",
     "href": "news/symposium-oer-meets-ai.html#practical-information",
-    "title": "Symposium: OER meets AI in Statistics Education",
+    "title": "OER meets AI in Statistics Education",
     "section": "Practical Information",
     "text": "Practical Information\nDate: Thursday, January 28\nTime: 13:00–17:00\nLocation: Mandeville Building, room T.B.A.\nOrganisation: Erasmus University Rotterdam"
   },
   {
     "objectID": "news/symposium-oer-meets-ai.html#register",
     "href": "news/symposium-oer-meets-ai.html#register",
-    "title": "Symposium: OER meets AI in Statistics Education",
+    "title": "OER meets AI in Statistics Education",
     "section": "Register",
     "text": "Register\nRegistration is free but required. Please register in advance using the link below.\n\nRegister here →\n\n\nJoin us for an afternoon of inspiring presentations, knowledge exchange, and discussion as we explore and shape the future of statistics education!"
   },
@@ -81,7 +81,7 @@
     "href": "news/index.html",
     "title": "ShareStats News",
     "section": "",
-    "text": "Symposium: OER meets AI in Statistics Education\n\n\n\nSymposium at Erasmus University Rotterdam\n\n\n\n\n\n\nJan 28, 2026\n\n\n\n\n\nNo matching items"
+    "text": "OER meets AI in Statistics Education\n\n\n\nSymposium at Erasmus University Rotterdam\n\n\n\n\n\n\nNov 27, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -256,7 +256,7 @@
     "href": "instructions/index.html",
     "title": "Instructional pages",
     "section": "",
-    "text": "Ans instructions\n\n\n\nInstructional video on how to upload a sharestats question to ans\n\n\n\n\n\n\nNov 26, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nCanvas instructions\n\n\n\nInstructional video on how to upload a sharestats question to Canvas\n\n\n\n\n\n\nNov 26, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nGrasple instructions\n\n\n\nInstructio on how to access sharestats questions in Grasple\n\n\n\n\n\n\nNov 26, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nHow to search\n\n\n\nInstructional video on how to search for exercises in the itembank and upload them to TestVision\n\n\n\n\n\n\nNov 26, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nHow use the R exams package\n\n\n\nInstructions on how to use the R exams package to create exam question packages\n\n\n\n\n\n\nNov 26, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nMoodle instructions\n\n\n\nInstructional video on how to upload a sharestats question to moodle\n\n\n\n\n\n\nNov 26, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nTestVision instructions\n\n\n\nInstructional video on how to upload a sharestats question to TestVision\n\n\n\n\n\n\nNov 26, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nWooclap instructions\n\n\n\nInstructional video on how to upload a sharestats question to wooclap\n\n\n\n\n\n\nNov 26, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\nNo matching items"
+    "text": "Ans instructions\n\n\n\nInstructional video on how to upload a sharestats question to ans\n\n\n\n\n\n\nNov 27, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nCanvas instructions\n\n\n\nInstructional video on how to upload a sharestats question to Canvas\n\n\n\n\n\n\nNov 27, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nGrasple instructions\n\n\n\nInstructio on how to access sharestats questions in Grasple\n\n\n\n\n\n\nNov 27, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nHow to search\n\n\n\nInstructional video on how to search for exercises in the itembank and upload them to TestVision\n\n\n\n\n\n\nNov 27, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nHow use the R exams package\n\n\n\nInstructions on how to use the R exams package to create exam question packages\n\n\n\n\n\n\nNov 27, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nMoodle instructions\n\n\n\nInstructional video on how to upload a sharestats question to moodle\n\n\n\n\n\n\nNov 27, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nTestVision instructions\n\n\n\nInstructional video on how to upload a sharestats question to TestVision\n\n\n\n\n\n\nNov 27, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\n\n\n\n\n\n\n\nWooclap instructions\n\n\n\nInstructional video on how to upload a sharestats question to wooclap\n\n\n\n\n\n\nNov 27, 2026\n\n\nSharon Klinkenberg\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "instructions/canvas.html",
